@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="chocoprotienbar" size="0.100000 0.116341" />
+    <ImageTarget name="lays" size="0.100000 0.104709" />
+    <ImageTarget name="almonds" size="0.100000 0.105424" />
+    <ImageTarget name="oreo" size="0.100000 0.069280" />
+    <ImageTarget name="maggie" size="0.100000 0.098990" />
+  </Tracking>
+</QCARConfig>
